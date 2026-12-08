@@ -1,0 +1,42 @@
+MESSAGE 1
+
+- Tool used: Claude
+
+- Original prompt: write me an email for my boss
+
+- Result: The AI gave a generic email requesting time off, full of placeholders like [Boss's Name], [start date] and [Your Name]. It guessed the topic (a vacation request) because I gave no details about who I am or what I wanted.
+
+- Improved prompt: I'm a project manager at Lumio, a 40-person company that makes lamps and light fittings. Lumio is moving its headquarters to the planet Magrathea in 5 weeks, and I've decided to follow. Write an email to my manager Marek asking how the move will work: the exact date and time, what each employee has to prepare, and what the company covers (costs, transport). Tone: professional and friendly. Maximum 150 words, with a subject line and the questions as a short bullet list.
+
+- Result: The AI wrote a ready-to-send email to Marek with a short bullet list of questions about the exact date and time, what each employee must prepare, and what the company covers (costs, transport). It added one extra question about what to do in the next five weeks and offered to help coordinate logistics. The tone was professional and friendly, and the only placeholder left was [Your Name].
+
+- What made the difference: The extra details about my boss and the company helped the AI understand what kind of email I needed.
+
+MESSAGE 2
+
+- Tool used: Claude
+
+- Original prompt: dinner idea
+
+- Result: The AI suggested one main dinner (lemon garlic chicken with roasted potatoes and green beans) plus four other options (shrimp, vegetarian, pasta, salad). It did not consider how many people I was feeding, my time or my budget, and it asked me for more details at the end.
+
+- Improved prompt: I’m cooking dinner tonight for my household of 4: two adults and two children aged 9 and 6. We’re in the middle of moving to Magrathea in 5 weeks, so we’re busy packing moving boxes and need a quick, easy meal. I want a dinner that takes 30 minutes maximum, uses only one pan, is kid-friendly and affordable. Give me the ingredient list and the steps in 5 lines maximum.
+
+- Result: The AI proposed one dinner: a one-pot cheesy sausage pasta for 4, ready in about 25 minutes. It gave an ingredient list and 5 short steps, mentioned that I only need one pot and one spoon, and offered a cheaper meat-free version with chickpeas.
+
+- What made the difference: Telling the AI about my family and our situation made the dinner idea more suitable for us.
+
+MESSAGE 3
+
+- Tool used: Claude
+
+- Original prompt: explain pensions
+
+- Result: The AI gave a long, technical overview of pension types (defined benefit, defined contribution, state pensions) with terms like vesting, compounding and longevity risk. It was not adapted to any particular reader, and it asked which country I was in.
+
+- Improved prompt: My 9-year-old asks me why their grandmother doesn't work any more. Explain what a pension is in simple words a 9-year-old can understand, using an everyday comparison. Warm tone, maximum 100 words.
+
+- Result: The AI explained a pension with a piggy bank comparison: Grandma saved a little money during her working years and now receives a bit every month. The tone was warm, the words were simple, and it was about 90 words, so within the 100-word limit.
+
+- What made the difference: Telling the AI the child’s age helped it explain the topic in an easier way that a 9-year-old can understand.
+

@@ -1,0 +1,59 @@
+FOOD SPOTTED IN THE FRIDGE
+- Skyr
+- Strawberries
+- St Moret cream cheese
+- Eggs
+- Sliced ham and cheese
+- Cherry tomatoes
+- Green salad, grated carrot
+- Carrots, bell peppers
+- Oranges, lemons, apples/pears
+- Olives, diced fruit, pasta salad
+- Yogurt and salad pots
+- Charcuterie
+- Sauces and condiments
+- Wine bottles
+- Drinks (milk, almond milk, juice, soda, water)
+
+DINNERS FOR THE NEXT 5 DAYS
+
+| Day   | Dish                            | People | Fridge items used           | Preparation time |
+|-------|---------------------------------|--------|-----------------------------|------------------|
+| Day 1 | Ham and cheese omelette + salad | 4      | Eggs, ham, cheese, salad    | 20 min           |
+| Day 2 | Creamy tomato pasta             | 4      | Tomatoes, St Moret, ham     | 25 min           |
+| Day 3 | Chicken wraps (nut-free)        | 5      | Peppers, salad, Skyr, lemon | 30 min           |
+| Day 4 | Egg fried rice                  | 4      | Eggs, carrots, peppers, ham | 20 min           |
+| Day 5 | Salmon with potatoes            | 4      | Lemon, Skyr, olives, fruit  | 30 min           |
+
+SHOPPING LIST
+
+Aisle: Meat and fish
+| Item                  | Price (EUR) |
+|-----------------------|-------------|
+| Chicken breast, 800 g | 10.00       |
+| Salmon fillets (4)    | 10.00       |
+
+Aisle: Bakery and dry goods
+| Item                         | Price (EUR) |
+|------------------------------|-------------|
+| Tortilla wraps (8), nut-free | 2.50        |
+
+Aisle: Fruit and vegetables
+| Item               | Price (EUR) |
+|--------------------|-------------|
+| Potatoes, 1 kg     | 2.00        |
+| Fresh herbs        | 2.00        |
+| Extra strawberries | 4.00        |
+
+Aisle: Frozen
+| Item          | Price (EUR) |
+|---------------|-------------|
+| Peas and corn | 2.50        |
+
+Aisle: Dairy and eggs
+| Item          | Price (EUR) |
+|---------------|-------------|
+| Grated cheese | 2.50        |
+| Extra eggs    | 3.00        |
+
+Total: 38.50 EUR

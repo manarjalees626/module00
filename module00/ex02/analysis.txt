@@ -1,0 +1,29 @@
+1. NOTICE PERIOD IN THE LEASE
+
+The lease requires a notice period of three (3) months (Article 6.1).
+
+2. REDUCED NOTICE PERIOD
+
+- Possible: yes
+- Reason(s): (1) The home is in Light City, a high-demand rental area listed in the appendix of the Housing Code. (2) The tenant is relocated by their employer (Lumio is moving its headquarters to Magrathea). The reason must be stated in the notice letter and proof must be enclosed (letter from Lumio), otherwise the 3-month period applies.
+- Article(s) of the Housing Code: Article L-213, 1° (high-demand area) and Article L-213, 2° (relocation by the employer). The reduced period is one month.
+
+3. EARLIEST DEPARTURE
+
+- Letter sent: today
+- Estimated receipt by the landlord: in 0 days (hand delivery against a signed receipt, Article L-214)
+- Earliest possible departure: in 1 month (about 30 days)
+- Compatible with the move in 5 weeks: yes
+- Explanation: Under Article L-214, the notice period starts on the day the landlord RECEIVES the letter, not the day it is sent. With hand delivery against a signed receipt, the landlord receives it today, so the one-month period ends in about 30 days, which is before the move in 5 weeks (35 days). With recorded delivery, a few days of postal delay would still fit. Under Article L-215, only rent and charges for the notice period are owed.
+
+4. FORBIDDEN CLAUSES
+
+| Lease clause (article) | What it says                                                                  | Housing Code article that forbids it |
+|------------------------|-------------------------------------------------------------------------------|--------------------------------------|
+| Article 4.1            | Rent must be paid exclusively by direct debit                                 | Article L-220 a)                     |
+| Article 4.2            | Late payment incurs a penalty of 10% of the rent per week of delay            | Article L-220 b)                     |
+| Article 7.3            | Home must be insured exclusively with VOGON INSURANCE, the landlord's partner | Article L-220 d)                     |
+| Article 7.5            | Keeping any pet whatsoever is forbidden                                       | Article L-220 c)                     |
+
+
+
